@@ -102,7 +102,7 @@ jobs:
           echo "GOPATH=${{ github.workspace }}" >> $GITHUB_ENV
           echo "${{ github.workspace }}/bin" >> $GITHUB_PATH
 
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@v7
       - run: npm install -g @bufbuild/buf
       - run: script/install-proto-tools
       - run: make proto-fmt
